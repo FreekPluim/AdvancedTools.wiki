@@ -4,7 +4,7 @@ For all these scenarios I will be running them with the camera pointed to and aw
 Cubes will be spawned. The cubes fall using gravity. 
 The objects spawned will be increased with each iteration.
 
-## Test data specifics
+### Test data specifics
 Cubes spawned:
 500, 1.000, 5.000, 10.000, 50.000, 100.000
 
@@ -15,7 +15,7 @@ A combination of cubes and balls will be put inside a box.
 The gravity applied on these cubes will change in a counter-clockwise rotation using a sine and cosine wave applied on the up and right vector of the gravity.
 The objects spawned will be increased with each iteration.
 
-## Test data specifics
+### Test data specifics
 Objects spawned:
 100, 500, 1.000, 5.000, 10.000, 50.000
 
@@ -27,7 +27,7 @@ All objects have gravity applied and collision enabled.
 Balls will be spawned inside a box. These balls will get a velocity in a random direction and just bounce around the room. 
 The objects spawned will be increased with each iteration.
 
-## Test data specifics
+### Test data specifics
 Objects spawned:
 100, 500, 1.000, 5.000, 10.000, 50.000
 
