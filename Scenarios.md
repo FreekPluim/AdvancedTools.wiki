@@ -5,10 +5,8 @@ Cubes will be spawned. The cubes fall using gravity.
 The objects spawned will be increased with each iteration.
 
 ### Test data specifics
-Cubes spawned:
-500, 1.000, 5.000, 10.000, 50.000, 100.000
-
-Cubes have no collision with each other and gravity is applied.
+- Objects spawned: 500, 1.000, 5.000, 10.000, 50.000, 100.000
+- Cubes have no collision with each other and gravity is applied.
 
 ## Scenario 2. Changing gravity
 A combination of cubes and balls will be put inside a box. 
@@ -16,10 +14,8 @@ The gravity applied on these cubes will change in a counter-clockwise rotation u
 The objects spawned will be increased with each iteration.
 
 ### Test data specifics
-Objects spawned:
-100, 500, 1.000, 5.000, 10.000, 50.000
-
-Split 50/50 between spheres and cubes
+- Objects spawned: 100, 500, 1.000, 5.000, 10.000, 50.000
+- Split 50/50 between spheres and cubes
 
 All objects have gravity applied and collision enabled.
 
