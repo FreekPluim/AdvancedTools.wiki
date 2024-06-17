@@ -16,15 +16,12 @@ The objects spawned will be increased with each iteration.
 ### Test data specifics
 - Objects spawned: 100, 500, 1.000, 5.000, 10.000, 50.000
 - Split 50/50 between spheres and cubes
-
-All objects have gravity applied and collision enabled.
+- All objects have gravity applied and collision enabled.
 
 ## Scenario 3: bouncing balls
 Balls will be spawned inside a box. These balls will get a velocity in a random direction and just bounce around the room. 
 The objects spawned will be increased with each iteration.
 
 ### Test data specifics
-Objects spawned:
-100, 500, 1.000, 5.000, 10.000, 50.000
-
-All objects are spheres with a bounciness of 1 with collidion enabled. 
+- Objects spawned: 100, 500, 1.000, 5.000, 10.000, 50.000
+- All objects are spheres with a bounciness of 1 with collidion enabled. 
