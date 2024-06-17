@@ -1,6 +1,6 @@
 For all these scenarios I will be running them with the camera pointed to and away from the objects and will be measuring the fps over 30 seconds to see what the impact of the number of objects is on the FPS and if rendering the objects has a meaningful impact.
 
-## Scenario 1: Dropping cubes.
+## Scenario 1: Falling Blocks.
 Cubes will be spawned. The cubes fall using gravity. 
 The objects spawned will be increased with each iteration.
 
